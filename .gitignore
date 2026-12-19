@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sdf
+*.VC.db
+*.opendb
+*.ipch
+
+# Build outputs (x64, x86 and Visual Studio intermediate folders)
+[Xx]64/
+[Xx]86/
+Win32/
+Debug/
+Release/
+
+# Object, debug and binary outputs
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.exe
+
+# Local temporary files
+_local_tls/
+__pycache__/
